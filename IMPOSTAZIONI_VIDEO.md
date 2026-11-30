@@ -19,3 +19,7 @@ Regole applicate a tutti i video e valide per i prossimi:
    inviti a servizi (es. "ottimizzazione del sito"); l'outro usa solo
    il nome e il claim "La tecnologia, ieri e oggi, raccontata con
    esperienza, passione e semplicità."
+
+5. **Post social**: ogni video è pubblicato con un post coerente e virale
+   (hook forte + CTA soft + claim Formbit24) e si chiude sempre con il
+   blocco hashtag standard definito in `SOCIAL_POSTS.md`.
