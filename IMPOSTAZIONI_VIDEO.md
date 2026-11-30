@@ -13,3 +13,9 @@ Regole applicate a tutti i video e valide per i prossimi:
    - 9:16: grafica nella fascia y ∈ [140, 1220], testo centrato da y = 1300
 3. Titoli e didascalie sono disegnati **una sola volta** dal renderer,
    mai incorporati nelle immagini di scena.
+
+4. **Nessuna dicitura commerciale**: Formbit24 è un progetto educativo
+   gratuito e indipendente, senza fini di lucro. Nei video non compaiono
+   inviti a servizi (es. "ottimizzazione del sito"); l'outro usa solo
+   il nome e il claim "La tecnologia, ieri e oggi, raccontata con
+   esperienza, passione e semplicità."
