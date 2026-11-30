@@ -1,5 +1,21 @@
 # 📢 Post social — "Il tuo smartphone ha un virus? I segnali da non ignorare"
 
+## Post unico — testo semplice, senza emoji, hashtag integrati (STANDARD)
+
+```
+STOP! Il tuo smartphone ha un virus? Questi segnali ti stanno avvisando proprio adesso.
+
+Lentezza improvvisa anche con poche app aperte, batteria che si scarica in poche ore, app che non hai mai installato, pubblicità che si apre fuori da ogni app, traffico dati anomalo e telefono caldo anche quando non lo usi: sono i campanelli d'allarme di un dispositivo compromesso.
+
+Nel video di 48 secondi trovi i 4 segnali e le 4 mosse per difenderti subito: disinstalla le app sospette, esegui una scansione antivirus, aggiorna il sistema operativo e, se il problema resta, ripristina il dispositivo. La prevenzione è una sola: scarica le app solo dagli store ufficiali.
+
+FORMbit24. La tecnologia, ieri e oggi, raccontata con esperienza, passione e semplicità.
+
+#TechHistory #ComputerScience #Geek #TechTok #InnovazioneDigitale #CuriositaInformatiche #OldSchoolTech #DigitalCulture #TechCommunity #ViralTech #TechReels #FYP #PerTe #ViralVideo #ViralShorts #youtubeshort #youtubevideo #tech #youtuber #youtube #viralvideo #retrotech #oldschool #fypシ゚viral🖤tiktok #SicurezzaInformatica #Smartphone #Virus #Malware #CyberSecurity #Privacy
+```
+
+---
+
 Post pronti, coerenti e virali. Tono: divulgativo, educativo e non commerciale.
 
 ---

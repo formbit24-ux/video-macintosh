@@ -20,9 +20,11 @@ Regole applicate a tutti i video e valide per i prossimi:
    il nome e il claim "La tecnologia, ieri e oggi, raccontata con
    esperienza, passione e semplicità."
 
-5. **Post social**: ogni video è pubblicato con un post coerente e virale
-   (hook forte + CTA soft + claim Formbit24) e si chiude sempre con il
-   blocco hashtag standard definito in `SOCIAL_POSTS.md`.
+5. **Post social**: ogni video è pubblicato con **un unico post** coerente
+   e virale, in **testo semplice: senza emoji e senza asterischi** (niente
+   grassetto o markup), con hook forte, CTA soft, claim Formbit24 e gli
+   **hashtag integrati in coda al testo** (blocco standard + eventuali
+   hashtag specifici del tema).
 
 6. **Copertine sempre**: dopo ogni video creare SEMPRE la copertina 16:9
    (1920×1080) e la copertina 9:16 (1080×1920) — titolo grande leggibile su
