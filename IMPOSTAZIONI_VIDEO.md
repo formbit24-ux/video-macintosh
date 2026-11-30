@@ -23,3 +23,8 @@ Regole applicate a tutti i video e valide per i prossimi:
 5. **Post social**: ogni video è pubblicato con un post coerente e virale
    (hook forte + CTA soft + claim Formbit24) e si chiude sempre con il
    blocco hashtag standard definito in `SOCIAL_POSTS.md`.
+
+6. **Copertine sempre**: dopo ogni video creare SEMPRE la copertina 16:9
+   (1920×1080) e la copertina 9:16 (1080×1920) — titolo grande leggibile su
+   zona libera, kicker chip, underline di accento e **logo Formbit24 in basso
+   a destra piccolo** (96 px su 16:9, 78 px su 9:16).
