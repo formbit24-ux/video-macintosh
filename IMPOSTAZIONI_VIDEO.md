@@ -1,0 +1,15 @@
+# Impostazioni standard video Formbit24
+
+Regole applicate a tutti i video e valide per i prossimi:
+
+1. **Logo Formbit24** (`branding/formbit24_logo.png`, PNG trasparente)
+   - Sempre **in basso a destra, piccolo**
+   - 16:9 (1920×1080): altezza ~96 px, margine 44 px
+   - 9:16 (1080×1920): altezza ~78 px, margine 30 px
+   - Leggero backdrop arrotondato semitrasparente per la leggibilità
+2. **Nessuna sovrapposizione testo/grafica**
+   - La fascia inferiore è riservata a testo e logo
+   - 16:9: testo in basso a sinistra (y ≥ 780), grafica sopra y ≤ 760
+   - 9:16: grafica nella fascia y ∈ [140, 1220], testo centrato da y = 1300
+3. Titoli e didascalie sono disegnati **una sola volta** dal renderer,
+   mai incorporati nelle immagini di scena.
