@@ -25,6 +25,11 @@ Regole applicate a tutti i video e valide per i prossimi:
    grassetto o markup), con hook forte, CTA soft, claim Formbit24 e gli
    **hashtag integrati in coda al testo** (blocco standard + eventuali
    hashtag specifici del tema).
+   - Il post deve essere **pronto da pubblicare**: copi e incolli, senza
+     ritocchi.
+   - Il file del post contiene **solo il titolo scelto dall'utente** (senza
+     virgolette né apici) e il testo del post: **niente blocchi di codice
+     (```), niente separatori ---, niente note o commenti di servizio**.
 
 6. **Copertine sempre**: dopo ogni video creare SEMPRE la copertina 16:9
    (1920×1080) e la copertina 9:16 (1080×1920) — titolo grande leggibile su
