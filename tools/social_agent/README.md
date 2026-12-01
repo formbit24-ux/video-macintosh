@@ -4,6 +4,25 @@ Agente IA che controlla quotidianamente i canali **YouTube**, **TikTok** e
 **Instagram** di FORMbit24, analizza le performance dei video recenti e segnala
 **quale video conviene pubblicare**.
 
+## Avvio rapido (3 modi, dal più facile)
+
+**1. Doppio clic dal computer** — scarica la cartella `tools/social_agent` ed esegui:
+- Windows: doppio clic su **`avvia_agente.bat`**
+- Mac/Linux: **`avvia_agente.sh`** (o `bash avvia_agente.sh`)
+
+Lo script installa da solo quello che serve e alla fine apre il report.
+
+**2. Un clic da GitHub** — vai alla pagina
+[**Actions → FORMbit24 social agent**](https://github.com/formbit24-ux/video-macintosh/actions/workflows/social-agent.yml)
+e premi **Run workflow** → **Run workflow**. Il report arriva come commit nel
+repo entro un minuto. Funziona su qualunque branch (scegli il branch dal
+menu a tendina); per il ciclo automatico giornaliero serve il branch `main`.
+
+**3. Una riga dal terminale**
+```bash
+python3 tools/social_agent/formbit24_social_agent.py
+```
+
 ## Canali monitorati
 
 | Piattaforma | Canale | Stato |
