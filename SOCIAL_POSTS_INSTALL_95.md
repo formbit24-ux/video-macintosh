@@ -10,4 +10,4 @@ Ma quella attesa faceva parte del gioco: quando il software finalmente partiva, 
 
 FORMbit24. La tecnologia, ieri e oggi, raccontata con esperienza, passione e semplicità.
 
-#formbit24 #FloppyDisk #Anni90 #RetroComputing #Nostalgia #TechHistory #TechHistory #ComputerScience #Geek #TechTok #InnovazioneDigitale #CuriositaInformatiche #OldSchoolTech #DigitalCulture #TechCommunity #ViralTech #TechReels #FYP #PerTe #ViralVideo #ViralShorts #youtubeshort #youtubevideo #tech #youtuber #youtube #viralvideo #retrotech #oldschool #fypシ゚viral🖤tiktok
+#formbit24 #FloppyDisk #Anni90 #RetroComputing #Nostalgia #TechHistory #ComputerScience #Geek #TechTok #InnovazioneDigitale #CuriositaInformatiche #OldSchoolTech #DigitalCulture #TechCommunity #ViralTech #TechReels #FYP #PerTe #ViralVideo #ViralShorts #youtubeshort #youtubevideo #tech #youtuber #youtube #viralvideo #retrotech #oldschool #fypシ゚viral🖤tiktok
