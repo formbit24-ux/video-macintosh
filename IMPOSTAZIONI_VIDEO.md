@@ -35,3 +35,7 @@ Regole applicate a tutti i video e valide per i prossimi:
    (1920×1080) e la copertina 9:16 (1080×1920) — titolo grande leggibile su
    zona libera, kicker chip, underline di accento e **logo Formbit24 in basso
    a destra piccolo** (96 px su 16:9, 78 px su 9:16).
+
+7. **Solo voce narrante, niente musica**: dai prossimi video l'audio deve
+   contenere **esclusivamente la voce narrante** (nessuna musica di sottofondo,
+   né arpeggi, né bassi, né effetti). I video pubblicati finora restano com'eri.
