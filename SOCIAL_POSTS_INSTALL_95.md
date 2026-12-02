@@ -2,7 +2,7 @@
 
 Come si installava un programma nel 1995? Servivano pazienza, floppy disk, e un po' di coraggio.
 
-Il programma non si scaricava: si comprava in scatola, con il manuale cartaceo e i dischi. A volte servivano venti floppy, uno alla volta: inserivi il disco, lanciavi il setup, e quando finiva ti chiedeva il successivo. E se un disco era graffiato, l'installazione falliva e si ripartiva da capo.
+Il programma non si scaricava: si comprava in scatola, con il manuale cartaceo e i dischi. A volte servivano venti floppy, uno alla volta: inserivi il disco, lanciavi il setup, e quando finiva ti chiedeva il successivo. E se un disco era corrotto, l'installazione si bloccava a metà e si ripartiva da capo.
 
 Poi c'erano i conflitti: driver da configurare, memoria da liberare, file di sistema da sistemare a mano con il manuale aperto sul tavolo. Oggi basta un clic: pochi minuti, e gli aggiornamenti arrivano da soli.
 
