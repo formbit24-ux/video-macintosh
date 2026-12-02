@@ -19,6 +19,7 @@ per scaricarlo con un clic.
 | Virus PC (7 segnali) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_virus_pc.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_virus_pc_web.mp4) |
 | Wi-Fi violato | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_wifi_violato.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_wifi_violato_web.mp4) |
 | Modem 56k | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_modem_56k.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_modem_56k_web.mp4) |
+| Installazione 1995 | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_install_1995.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_install_1995_web.mp4) |
 
 ## Video 9:16 (TikTok, Reels, Shorts)
 
@@ -34,6 +35,7 @@ per scaricarlo con un clic.
 | Virus PC (7 segnali) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_virus_pc_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_virus_pc_social_light.mp4) |
 | Wi-Fi violato | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_wifi_violato_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_wifi_violato_social_light.mp4) |
 | Modem 56k | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_modem_56k_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_modem_56k_social_light.mp4) |
+| Installazione 1995 | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_install_1995_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_install_1995_social_light.mp4) |
 
 ## Copertine
 
@@ -48,9 +50,11 @@ per scaricarlo con un clic.
 | Virus PC (7 segnali) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/pcvirus_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/pcvirus_copertina_916.png) |
 | Wi-Fi violato | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/wifi_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/wifi_copertina_916.png) |
 | Modem 56k | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/modem_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/modem_copertina_916.png) |
+| Installazione 1995 | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/install95_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/install95_copertina_916.png) |
 
 ## Post social pronti da pubblicare
 
+- [Installazione 1995](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_INSTALL_95.md)
 - [Modem 56k](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_MODEM_56K.md)
 - [Wi-Fi violato](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_WIFI.md)
 - [Virus PC](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_VIRUS_PC.md)
