@@ -1,0 +1,58 @@
+# Scarica i video FORMbit24
+
+Ogni link qui sotto apre la pagina GitHub del file: premi il pulsante
+**"Download raw file"** (icona freccia in alto a destra del riquadro del file)
+per scaricarlo con un clic.
+
+## Video 16:9 (YouTube)
+
+| Video | Master | Versione web |
+|-------|--------|--------------|
+| Macintosh anni 80 | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/macintosh_anni80.mp4) | — |
+| Boot Macintosh con voce | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/macintosh_boot_voce.mp4) | — |
+| Windows 3.1 | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/windows_31_boot_voce.mp4) | — |
+| Motori di ricerca | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_motori_ricerca.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_motori_ricerca_web.mp4) |
+| DNS | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_dns.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_dns_web.mp4) |
+| Indirizzo IP | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_ip.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_ip_web.mp4) |
+| IPv4 e IPv6 | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_ipv4_ipv6.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_ipv4_ipv6_web.mp4) |
+| Virus smartphone | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_virus_smartphone.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_virus_smartphone_web.mp4) |
+| Virus PC (7 segnali) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_virus_pc.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_virus_pc_web.mp4) |
+| Wi-Fi violato | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_wifi_violato.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_wifi_violato_web.mp4) |
+
+## Video 9:16 (TikTok, Reels, Shorts)
+
+| Video | Versione social | Versione leggera |
+|-------|-----------------|------------------|
+| Macintosh anni 80 | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/macintosh_anni80_social.mp4) | — |
+| Boot Macintosh con voce | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/macintosh_boot_voce_social.mp4) | — |
+| Windows 3.1 | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/windows_31_boot_voce_social.mp4) | — |
+| DNS | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_dns_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_dns_social_light.mp4) |
+| Indirizzo IP | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_ip_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_ip_social_light.mp4) |
+| IPv4 e IPv6 | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_ipv4_ipv6_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_ipv4_ipv6_social_light.mp4) |
+| Virus smartphone | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_virus_smartphone_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_virus_smartphone_social_light.mp4) |
+| Virus PC (7 segnali) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_virus_pc_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_virus_pc_social_light.mp4) |
+| Wi-Fi violato | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_wifi_violato_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_wifi_violato_social_light.mp4) |
+
+## Copertine
+
+| Video | 16:9 | 9:16 |
+|-------|------|------|
+| Macintosh anni 80 | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/macintosh_anni80_copertina.png) | — |
+| Windows 3.1 | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/windows_31_copertina.png) | — |
+| DNS | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/dns_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/dns_copertina_916.png) |
+| Indirizzo IP | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/ip_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/ip_copertina_916.png) |
+| IPv4 e IPv6 | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/ipv46_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/ipv46_copertina_916.png) |
+| Virus smartphone | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/virus_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/virus_copertina_916.png) |
+| Virus PC (7 segnali) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/pcvirus_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/pcvirus_copertina_916.png) |
+| Wi-Fi violato | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/wifi_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/wifi_copertina_916.png) |
+
+## Post social pronti da pubblicare
+
+- [Wi-Fi violato](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_WIFI.md)
+- [Virus PC](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_VIRUS_PC.md)
+- [Virus smartphone](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_VIRUS_SMARTPHONE.md)
+- [IPv4 e IPv6](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_IPV4_IPV6.md)
+- [Indirizzo IP](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_INDIRIZZO_IP.md)
+- [DNS](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_DNS.md)
+- [Motori di ricerca](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_MOTORI_RICERCA.md)
+- [Macintosh / Windows / motori (primi video)](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS.md)
