@@ -10,4 +10,4 @@ Fai il test: chiudi gli occhi e ripensa a quel suono. Lo riconosci in 1 secondo?
 
 FORMbit24. La tecnologia, ieri e oggi, raccontata con esperienza, passione e semplicità.
 
-#TechHistory #ComputerScience #Geek #TechTok #InnovazioneDigitale #CuriositaInformatiche #OldSchoolTech #DigitalCulture #TechCommunity #ViralTech #TechReels #FYP #PerTe #ViralVideo #ViralShorts #youtubeshort #youtubevideo #tech #youtuber #youtube #viralvideo #retrotech #oldschool #fypシ゚viral🖤tiktok #Modem56k #DialUp #Anni90 #Nostalgia #RetroComputing #InternetStoria
+#formbit24 #Modem56k #DialUp #Anni90 #Nostalgia #RetroComputing #InternetStoria #TechHistory #ComputerScience #Geek #TechTok #InnovazioneDigitale #CuriositaInformatiche #OldSchoolTech #DigitalCulture #TechCommunity #ViralTech #TechReels #FYP #PerTe #ViralVideo #ViralShorts #youtubeshort #youtubevideo #tech #youtuber #youtube #viralvideo #retrotech #oldschool #fypシ゚viral🖤tiktok
