@@ -41,3 +41,15 @@ Regole applicate a tutti i video e valide per i prossimi:
 7. **Solo voce narrante, niente musica**: dai prossimi video l'audio deve
    contenere **esclusivamente la voce narrante** (nessuna musica di sottofondo,
    né arpeggi, né bassi, né effetti). I video pubblicati finora restano com'eri.
+
+8. **Un solo video 16:9 e uno 9:16 per ogni argomento**: ogni nuovo video viene
+   prodotto esattamente in **due versioni** — una **16:9 (1920×1080)** e una
+   **9:16 (1080×1920)** — senza varianti aggiuntive oltre a quelle di
+   consegna già standard (master/web per 16:9, social/light per 9:16).
+   Direttiva memorizzata su richiesta dell'utente.
+
+9. **Pronuncia TTS delle sigle**: nello script della voce le sigle inglesi
+   si scrivono in forma pronunciabile (es. **"ramm"** al posto di "RAM":
+   Piper legge le maiuscole lettera per lettera) e **le espressioni inglesi
+   si evitano nell'audio** (si riformulano in italiano; il termine tecnico
+   resta a schermo nei diagrammi). Verificare con trascrizione automatica.
