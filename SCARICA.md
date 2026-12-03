@@ -24,6 +24,7 @@ per scaricarlo con un clic.
 | Dark web | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_dark_web.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_dark_web_web.mp4) |
 | Core 2 Duo | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_core2duo.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_core2duo_web.mp4) |
 | Sono tutti computer | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_tutti_computer.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_tutti_computer_web.mp4) |
+| Alfabetizzazione informatica (corso 24h, solo 16:9) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_alfabetizzazione.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_alfabetizzazione_web.mp4) |
 
 ## Video 9:16 (TikTok, Reels, Shorts)
 
@@ -63,6 +64,7 @@ per scaricarlo con un clic.
 | Dark web | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/darkweb_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/darkweb_copertina_916.png) |
 | Core 2 Duo | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/core2duo_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/core2duo_copertina_916.png) |
 | Sono tutti computer | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/tutticomputer_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/tutticomputer_copertina_916.png) |
+| Alfabetizzazione informatica | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/alfabetizzazione_copertina_169.png) | — |
 
 ## Post social pronti da pubblicare
 
