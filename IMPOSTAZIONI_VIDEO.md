@@ -53,3 +53,11 @@ Regole applicate a tutti i video e valide per i prossimi:
    Piper legge le maiuscole lettera per lettera) e **le espressioni inglesi
    si evitano nell'audio** (si riformulano in italiano; il termine tecnico
    resta a schermo nei diagrammi). Verificare con trascrizione automatica.
+
+10. **Hook dei primi 3 secondi (virale)**: ogni video DEVE catturare
+   l'attenzione nei primi 3 secondi. Regole operative: la narrazione parte
+   SUBITO con un gancio (data precisa, numero shock o domanda), mai con
+   introduzioni lente del tipo "oggi parliamo di..."; la prima scena visiva
+   e' d'impatto e coerente col gancio; la banda titolo della prima scena
+   riporta il claim forte, non il titolo del canale. Direttiva memorizzata
+   su richiesta dell'utente: vale per TUTTI i video da ora in poi.
