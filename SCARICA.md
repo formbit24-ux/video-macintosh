@@ -71,6 +71,7 @@ per scaricarlo con un clic.
 
 ## Post social pronti da pubblicare
 
+- [Alfabetizzazione informatica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_ALFABETIZZAZIONE.md)
 - [Dos Shell](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_DOSSHELL.md)
 - [Sono tutti computer](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_TUTTI_COMPUTER.md)
 - [Core 2 Duo](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_CORE2DUO.md)
