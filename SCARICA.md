@@ -25,6 +25,7 @@ per scaricarlo con un clic.
 | Core 2 Duo | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_core2duo.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_core2duo_web.mp4) |
 | Sono tutti computer | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_tutti_computer.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_tutti_computer_web.mp4) |
 | Alfabetizzazione informatica (corso 24h, solo 16:9) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_alfabetizzazione.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_alfabetizzazione_web.mp4) |
+| Dos Shell | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_dos_shell.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_dos_shell_web.mp4) |
 
 ## Video 9:16 (TikTok, Reels, Shorts)
 
@@ -45,6 +46,7 @@ per scaricarlo con un clic.
 | Dark web | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_dark_web_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_dark_web_social_light.mp4) |
 | Core 2 Duo | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_core2duo_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_core2duo_social_light.mp4) |
 | Sono tutti computer | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_tutti_computer_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_tutti_computer_social_light.mp4) |
+| Dos Shell | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_dos_shell_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_dos_shell_social_light.mp4) |
 
 ## Copertine
 
@@ -65,9 +67,11 @@ per scaricarlo con un clic.
 | Core 2 Duo | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/core2duo_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/core2duo_copertina_916.png) |
 | Sono tutti computer | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/tutticomputer_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/tutticomputer_copertina_916.png) |
 | Alfabetizzazione informatica | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/alfabetizzazione_copertina_169.png) | — |
+| Dos Shell | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/dosshell_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/dosshell_copertina_916.png) |
 
 ## Post social pronti da pubblicare
 
+- [Dos Shell](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_DOSSHELL.md)
 - [Sono tutti computer](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_TUTTI_COMPUTER.md)
 - [Core 2 Duo](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_CORE2DUO.md)
 - [Dark web](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_DARK_WEB.md)
