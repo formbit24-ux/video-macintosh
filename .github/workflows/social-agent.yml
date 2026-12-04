@@ -1,0 +1,35 @@
+name: FORMbit24 social agent
+
+on:
+  schedule:
+    - cron: "0 6 * * *"   # ogni giorno alle 06:00 UTC (07:00 ora italiana)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installa dipendenze
+        run: pip install yt-dlp
+
+      - name: Esegui agente social
+        run: python3 tools/social_agent/formbit24_social_agent.py --max 12 --out tools/social_agent/report.md
+
+      - name: Committa report aggiornato
+        run: |
+          git config user.name "formbit24-social-agent"
+          git config user.email "agent@formbit24"
+          git add tools/social_agent/report.md
+          git diff --cached --quiet || git commit -m "Report agente social del $(date -u +%Y-%m-%d)"
+          git push

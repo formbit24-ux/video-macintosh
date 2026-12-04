@@ -1,0 +1,63 @@
+# Impostazioni standard video Formbit24
+
+Regole applicate a tutti i video e valide per i prossimi:
+
+1. **Logo Formbit24** (`branding/formbit24_logo.png`, PNG trasparente)
+   - Sempre **in basso a destra, piccolo**
+   - 16:9 (1920×1080): altezza ~96 px, margine 44 px
+   - 9:16 (1080×1920): altezza ~78 px, margine 30 px
+   - Leggero backdrop arrotondato semitrasparente per la leggibilità
+2. **Nessuna sovrapposizione testo/grafica**
+   - La fascia inferiore è riservata a testo e logo
+   - 16:9: testo in basso a sinistra (y ≥ 780), grafica sopra y ≤ 760
+   - 9:16: grafica nella fascia y ∈ [140, 1220], testo centrato da y = 1300
+3. Titoli e didascalie sono disegnati **una sola volta** dal renderer,
+   mai incorporati nelle immagini di scena.
+
+4. **Nessuna dicitura commerciale**: Formbit24 è un progetto educativo
+   gratuito e indipendente, senza fini di lucro. Nei video non compaiono
+   inviti a servizi (es. "ottimizzazione del sito"); l'outro usa solo
+   il nome e il claim "La tecnologia, ieri e oggi, raccontata con
+   esperienza, passione e semplicità."
+
+5. **Post social**: ogni video è pubblicato con **un unico post** coerente
+   e virale, in **testo semplice: senza emoji e senza asterischi** (niente
+   grassetto o markup), con hook forte, CTA soft, claim Formbit24 e gli
+   **hashtag integrati in coda al testo** (blocco standard + eventuali
+   hashtag specifici del tema).
+   - Il post deve essere **pronto da pubblicare**: copi e incolli, senza
+     ritocchi.
+   - Il file del post contiene **solo il titolo scelto dall'utente** (senza
+     virgolette né apici) e il testo del post: **niente blocchi di codice
+     (```), niente separatori ---, niente note o commenti di servizio**.
+   - **Ordine degli hashtag**: prima **#formbit24**, poi gli **hashtag coerenti
+     con il tema del video**, e per ultimi quelli **virali** (blocco standard).
+
+6. **Copertine sempre**: dopo ogni video creare SEMPRE la copertina 16:9
+   (1920×1080) e la copertina 9:16 (1080×1920) — titolo grande leggibile su
+   zona libera, kicker chip, underline di accento e **logo Formbit24 in basso
+   a destra piccolo** (96 px su 16:9, 78 px su 9:16).
+
+7. **Solo voce narrante, niente musica**: dai prossimi video l'audio deve
+   contenere **esclusivamente la voce narrante** (nessuna musica di sottofondo,
+   né arpeggi, né bassi, né effetti). I video pubblicati finora restano com'eri.
+
+8. **Un solo video 16:9 e uno 9:16 per ogni argomento**: ogni nuovo video viene
+   prodotto esattamente in **due versioni** — una **16:9 (1920×1080)** e una
+   **9:16 (1080×1920)** — senza varianti aggiuntive oltre a quelle di
+   consegna già standard (master/web per 16:9, social/light per 9:16).
+   Direttiva memorizzata su richiesta dell'utente.
+
+9. **Pronuncia TTS delle sigle**: nello script della voce le sigle inglesi
+   si scrivono in forma pronunciabile (es. **"ramm"** al posto di "RAM":
+   Piper legge le maiuscole lettera per lettera) e **le espressioni inglesi
+   si evitano nell'audio** (si riformulano in italiano; il termine tecnico
+   resta a schermo nei diagrammi). Verificare con trascrizione automatica.
+
+10. **Hook dei primi 3 secondi (virale)**: ogni video DEVE catturare
+   l'attenzione nei primi 3 secondi. Regole operative: la narrazione parte
+   SUBITO con un gancio (data precisa, numero shock o domanda), mai con
+   introduzioni lente del tipo "oggi parliamo di..."; la prima scena visiva
+   e' d'impatto e coerente col gancio; la banda titolo della prima scena
+   riporta il claim forte, non il titolo del canale. Direttiva memorizzata
+   su richiesta dell'utente: vale per TUTTI i video da ora in poi.
