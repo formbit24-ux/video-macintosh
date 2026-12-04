@@ -1,4 +1,4 @@
-# Report agente social FORMbit24 — 02/12/2026
+# Report agente social FORMbit24 — 04/12/2026
 
 ## Stato piattaforme
 
@@ -10,43 +10,41 @@
 
 | # | Video | Viste | Viste/gg | Eng.% | Tema | Punteggio |
 |---|-------|-------|----------|-------|------|-----------|
-| 1 | Come capire se il tuo Wi-Fi è violato? E come difenderti in … | 9 | 9.0 | 22.22 | sicurezza | 100.0 |
-| 2 | IPv4 e IPv6: la lezione più importante nella storia di inter… | 8 | 4.0 | 12.5 | retro_storia | 78.2 |
-| 3 | STOP! Il tuo smartphone ha un virus? | 7 | 3.5 | 14.29 | sicurezza | 74.5 |
-| 4 | Cos'è l'INDIRIZZO IP? | 16 | 8.0 | 0.0 | rete_spiegazioni | 65.5 |
-| 5 | Come capire se il PC ha un virus: 7 segnali da conoscere | 7 | 3.5 | 14.29 | sicurezza | 65.4 |
+| 1 | Il modem 56k: quel suono che nessuno dimentica | 29 | 14.5 | 0.0 | retro_storia | 78.2 |
+| 2 | Come capire se il tuo Wi-Fi è violato? E come difenderti in … | 11 | 3.7 | 18.18 | sicurezza | 78.2 |
+| 3 | Cos'è l'INDIRIZZO IP? | 23 | 5.8 | 0.0 | rete_spiegazioni | 65.4 |
+| 4 | STOP! Il tuo smartphone ha un virus? | 7 | 1.8 | 14.29 | sicurezza | 63.7 |
+| 5 | Storia dei processori Core 2 Duo: il chip che cambiò tutto n… | 23 | 11.5 | 0.0 | retro_storia | 61.8 |
 
 ## Top video TikTok
 
 | # | Video | Viste | Viste/gg | Eng.% | Tema | Punteggio |
 |---|-------|-------|----------|-------|------|-----------|
-| 1 | Come capire se il tuo Wi-Fi è violato? E come difenderti in … | 244 | 244.0 | 2.05 | sicurezza | 85.4 |
-| 2 | Il tuo telefono ha un "indirizzo di casa": è l'IP! Cos'è l'i… | 246 | 123.0 | 4.07 | altro | 85.4 |
-| 3 | STOP! Il tuo smartphone ha un virus?  Questi segnali ti stan… | 259 | 129.5 | 0.77 | sicurezza | 58.2 |
-| 4 | IPv4 e IPv6: la lezione più importante nella storia di inter… | 245 | 122.5 | 1.63 | retro_storia | 58.2 |
-| 5 | Ma davvero, cos'è il DNS? È la rubrica dei nomi di internet:… | 218 | 109.0 | 1.83 | rete_spiegazioni | 54.5 |
+| 1 | Come si installava un programma nel 1995?  Servivano pazienz… | 268 | 134.0 | 5.97 | retro_storia | 89.1 |
+| 2 | Il modem 56k: quel suono che nessuno dimentica.   Se lo hai … | 287 | 143.5 | 3.14 | retro_storia | 87.3 |
+| 3 | Il tuo smartphone è un computer: ecco perché (CPU, RAM e dis… | 229 | 229.0 | 1.31 | altro | 70.9 |
+| 4 | Storia dei processori Core 2 Duo: il chip che cambiò tutto n… | 260 | 130.0 | 1.92 | retro_storia | 61.8 |
+| 5 | Come capire se il tuo Wi-Fi è violato? E come difenderti in … | 250 | 83.3 | 2.4 | sicurezza | 61.8 |
 
 ## Temi che funzionano
 
-- altro: mediana punteggio 65.5 su 2 video
-- sicurezza: mediana punteggio 61.8 su 8 video
-- office_produttivita: mediana punteggio 59.1 su 2 video
-- rete_spiegazioni: mediana punteggio 36.4 su 5 video
-- retro_storia: mediana punteggio 29.1 su 7 video
+- retro_storia: mediana punteggio 61.8 su 8 video
+- altro: mediana punteggio 52.7 su 5 video
+- sicurezza: mediana punteggio 48.2 su 8 video
+- rete_spiegazioni: mediana punteggio 36.4 su 3 video
 
 ## Raccomandazione: cosa pubblicare adesso
 
-Il tema più performante adesso è: sicurezza (seguito da office_produttivita, rete_spiegazioni).
+Il tema più performante adesso è: retro_storia (seguito da sicurezza, rete_spiegazioni).
 
 Da pubblicare ora (top 3 della coda):
-  1. [sicurezza] Cos'è il dark web? E i tuoi dati ci sono davvero?
+  1. [rete_spiegazioni] Prima di Google: come si cercava qualcosa su internet?
   2. [office_produttivita] Perché il tuo PC si scalda così tanto? 5 errori che tutti fanno
-  3. [rete_spiegazioni] Prima di Google: come si cercava qualcosa su internet?
 
-Video campione del momento: "Come capire se il tuo Wi-Fi è violato? E come difenderti in 2 minuti." su YouTube (9 visualizzazioni. 9.0/giorno).
+Video campione del momento: "Come si installava un programma nel 1995?  Servivano pazienza. floppy..." su TikTok (268 visualizzazioni. 134.0/giorno).
 Sfrutta la scia: pubblica la prossima puntata sullo stesso tema entro 48 ore.
 
-Orario di pubblicazione: i tuoi video migliori sono stati pubblicati di lunedì (euristica sui top 6).
+Orario di pubblicazione: i tuoi video migliori sono stati pubblicati di mercoledì (euristica sui top 6).
 
 ---
 Generato automaticamente da tools/social_agent/formbit24_social_agent.py (ultimi 12 video per piattaforma).
