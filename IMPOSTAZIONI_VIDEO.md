@@ -61,3 +61,20 @@ Regole applicate a tutti i video e valide per i prossimi:
    e' d'impatto e coerente col gancio; la banda titolo della prima scena
    riporta il claim forte, non il titolo del canale. Direttiva memorizzata
    su richiesta dell'utente: vale per TUTTI i video da ora in poi.
+
+11. **Consegna essenziale (formato tabella)**: per i prossimi video creare
+   SOLO questi contenuti — master 16:9, video 9:16 (TikTok/Reels/Shorts),
+   copertina 16:9, copertina 9:16, post social, SCARICA.md — e presentare
+   la consegna con questa tabella compatta (colonne «Contenuto» e «Link»):
+
+   | **Contenuto** | **Link** |
+   | --- | --- |
+   | **Video 16:9** master | <link> |
+   | **Video 9:16** (TikTok/Reels/Shorts) | <link> |
+   | **Copertina 16:9** | <link> |
+   | **Copertina 9:16** | <link> |
+   | **Post social pronto** | <link> |
+   | **Scarica tutto** | <link SCARICA.md> |
+
+   Direttiva memorizzata su richiesta dell'utente: vale per TUTTI i video
+   da ora in poi (nessun report lungo, solo la tabella).
