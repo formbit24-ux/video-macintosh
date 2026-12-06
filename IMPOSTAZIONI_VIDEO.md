@@ -87,3 +87,11 @@ Regole applicate a tutti i video e valide per i prossimi:
    fotografica. I pannelli piatti in stile illustrazione vanno evitati.
    Direttiva memorizzata su richiesta dell'utente: vale per TUTTI i video
    da ora in poi.
+
+13. **Voce empatica**: la voce narrante deve essere calda, empatica e
+   accogliente (non robotica né meccanica). Da ora in poi si usa la voce
+   Piper **Serena** (`it_IT-serena-medium`, 22050 Hz) con parametri "calda":
+   `length_scale=1.10` (ritmo lento e rilassato), `noise_scale=0.7`,
+   `noise_w_scale=0.9` (intonazione più espressiva e naturale). Tutte le
+   linee vanno comunque verificate con whisper. Direttiva memorizzata su
+   richiesta dell'utente: vale per TUTTI i video da ora in poi.
