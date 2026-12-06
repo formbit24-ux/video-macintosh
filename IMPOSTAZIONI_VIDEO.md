@@ -115,5 +115,29 @@ Regole applicate a tutti i video e valide per i prossimi:
      bande titolo NON devono essere coperti dagli effetti (verifica frame
      per frame). Riferimento implementativo: `cinema_pass()` e `light_leak()`
      in `render_emu_anim.py` (progetto Winamp/eMule, commit 1fb8935).
+
+15. **Meno slideshow, più film (movimento vero)**: i video NON devono
+   sembrare una sequenza di foto con zoom lento a cui si aggiungono
+   pannelli. Ogni scena deve avere **movimento continuo e filmico**:
+   - **La camera si muove sempre in modo netto**: dolly-in/push-in
+     continuo per tutta la scena (non un loop di zoom), pan laterali con
+     deriva, piccoli shake sui momenti d'impatto;
+   - **Parallax su più livelli**: primo piano e sfondo separati che si
+     muovono a velocità diverse (profondità reale, non un'unica foto che
+     zooma);
+   - **Almeno un soggetto che AGISCE in ogni scena**: mouse che si muove
+     e clicca, finestre che si aprono/chiudono, cavi ondeggianti, LED,
+     righe di codice/schermate che scorrono, pacchetti dati che volano
+     lungo la rete, barre che si riempiono, orologi che avanzano, oggetti
+     che entrano ed escono dall'inquadratura;
+   - **Montaggio da film**: transizioni con movimento (whip pan, match
+     cut, dip to black tra atti, oggetti che attraversano il taglio), non
+     solo crossfade morbido;
+   - **Continuità tra le scene**: quando possibile l'elemento animato
+     prosegue il suo movimento attraverso il taglio (es. un download che
+     avanza, un cavo che ondeggia).
+   In pratica: se guardando la scena per 2 secondi l'unica cosa che si
+   muove è lo zoom dello sfondo, la scena va rifatta.
    Direttiva memorizzata su richiesta dell'utente: vale per TUTTI i video
-   da ora in poi.
+   da ora in poi. Reference: `cinema_pass()` in `render_emu_anim.py` per
+   il look, con motion aggiuntivo per scena da progettare ad hoc.
