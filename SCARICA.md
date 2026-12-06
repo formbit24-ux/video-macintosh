@@ -35,6 +35,7 @@ per scaricarlo con un clic.
 | 5 invenzioni fantastiche che abbiamo dimenticato | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_5invenzioni.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_5invenzioni_web.mp4) |
 | Il pulsante TURBO dei PC | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_turbo.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_turbo_web.mp4) |
 | Winamp ed eMule: la giungla dei download | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_winamp_emule.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_winamp_emule_web.mp4) |
+| I bip del BIOS: quando il PC parlava | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_bios_bip.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_bios_bip_web.mp4) |
 
 ## Video 9:16 (TikTok, Reels, Shorts)
 
@@ -65,6 +66,7 @@ per scaricarlo con un clic.
 | 5 invenzioni fantastiche che abbiamo dimenticato | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_5invenzioni_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_5invenzioni_social_light.mp4) |
 | Il pulsante TURBO dei PC | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_turbo_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_turbo_social_light.mp4) |
 | Winamp ed eMule: la giungla dei download | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_winamp_emule_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_winamp_emule_social_light.mp4) |
+| I bip del BIOS: quando il PC parlava | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_bios_bip_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_bios_bip_social_light.mp4) |
 
 ## Copertine
 
@@ -95,6 +97,7 @@ per scaricarlo con un clic.
 | 5 invenzioni fantastiche che abbiamo dimenticato | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/5invenzioni_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/5invenzioni_copertina_916.png) |
 | Il pulsante TURBO dei PC | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/turbo_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/turbo_copertina_916.png) |
 | Winamp ed eMule: la giungla dei download | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/winamp_emule_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/winamp_emule_copertina_916.png) |
+| I bip del BIOS: quando il PC parlava | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/bios_bip_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/bios_bip_copertina_916.png) |
 
 ## Post social pronti da pubblicare
 
@@ -107,6 +110,7 @@ per scaricarlo con un clic.
 - [MSN Messenger: due note e sapevi chi era entrato](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_MSN.md)
 - [5 invenzioni fantastiche che abbiamo dimenticato](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_5INVENZIONI.md)
 - [Winamp ed eMule: la giungla dei download](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_WINAMP_EMULE.md)
+- [I bip del BIOS: quando il PC parlava](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_BIOS.md)
 - [Alfabetizzazione informatica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_ALFABETIZZAZIONE.md)
 - [Dos Shell](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_DOSSHELL.md)
 - [Sono tutti computer](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_TUTTI_COMPUTER.md)
