@@ -95,3 +95,25 @@ Regole applicate a tutti i video e valide per i prossimi:
    `noise_w_scale=0.9` (intonazione più espressiva e naturale). Tutte le
    linee vanno comunque verificate con whisper. Direttiva memorizzata su
    richiesta dell'utente: vale per TUTTI i video da ora in poi.
+
+14. **Stile cinematico (standard di rendering)**: ogni video passa da un
+   pass filmico applicato a TUTTI i frame, oltre a foto reali, Ken Burns e
+   elementi animati (regola 12):
+   - **Color grade filmico**: curva a S con luci dorate e ombre fredde
+     (LUT per canale: R ×1.05, G ×1.0, B ×0.96);
+   - **Bloom** sulle parti luminose (schermi CRT, LCD, LED, barre di
+     spettro): soglia ~152, guadagno ~0.5, blur a risoluzione ridotta;
+   - **Polvere sospesa in movimento**: ~40 particelle calde (255, 224, 180)
+     con drift lento continuo per tutta la durata;
+   - **Light leak** radiali caldi cotti nei piatti foto, angoli alternati
+     tra una scena e l'altra;
+   - **Scrim morbida** in basso (gradiente navy ~125 di alpha): la banda
+     dei titoli risalta senza bordi duri;
+   - **Ken Burns con easing** smoothstep (t·t·(3−2t)) e micro-flicker da
+     proiettore (~1% a 7.3 Hz);
+   - la leggibilità resta prioritaria: testi, ricostruzioni di programmi e
+     bande titolo NON devono essere coperti dagli effetti (verifica frame
+     per frame). Riferimento implementativo: `cinema_pass()` e `light_leak()`
+     in `render_emu_anim.py` (progetto Winamp/eMule, commit 1fb8935).
+   Direttiva memorizzata su richiesta dell'utente: vale per TUTTI i video
+   da ora in poi.
