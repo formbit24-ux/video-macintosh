@@ -78,3 +78,12 @@ Regole applicate a tutti i video e valide per i prossimi:
 
    Direttiva memorizzata su richiesta dell'utente: vale per TUTTI i video
    da ora in poi (nessun report lungo, solo la tabella).
+
+12. **Grafica dinamica e realistica**: i video NON devono sembrare
+   cartoni animati né successioni di immagini statiche. Da usare SEMPRE:
+   foto reali (PD/CC0) come base delle scene con movimento Ken Burns
+   (zoom/pan lenti), elementi animati (LED che lampeggiano, contatori,
+   oggetti che scorrono, impulsi), transizioni fluide, grain/vignetta
+   fotografica. I pannelli piatti in stile illustrazione vanno evitati.
+   Direttiva memorizzata su richiesta dell'utente: vale per TUTTI i video
+   da ora in poi.
