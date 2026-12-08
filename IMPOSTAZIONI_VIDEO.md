@@ -31,7 +31,12 @@ Regole applicate a tutti i video e valide per i prossimi:
      virgolette né apici) e il testo del post: **niente blocchi di codice
      (```), niente separatori ---, niente note o commenti di servizio**.
    - **Ordine degli hashtag**: prima **#formbit24**, poi gli **hashtag coerenti
-     con il tema del video**, e per ultimi quelli **virali** (blocco standard).
+     con il tema del video**, e per ultimi quelli **virali**.
+   - **Hashtag RIDOTTI (richiesta utente)**: il blocco hashtag deve essere
+     BREVE, non lunghissimo. Standard: **#formbit24 + 3 hashtag di tema +
+     6 virali = massimo 10 in totale**. Blocco virale ridotto standard:
+     `#TechHistory #RetroTech #TechTok #Geek #FYP #PerTe #viral #youtubeshort`
+     (usarne 6, scelta libera in base al tema).
 
 6. **Copertine sempre**: dopo ogni video creare SEMPRE la copertina 16:9
    (1920×1080) e la copertina 9:16 (1080×1920) — titolo grande leggibile su
@@ -141,3 +146,41 @@ Regole applicate a tutti i video e valide per i prossimi:
    Direttiva memorizzata su richiesta dell'utente: vale per TUTTI i video
    da ora in poi. Reference: `cinema_pass()` in `render_emu_anim.py` per
    il look, con motion aggiuntivo per scena da progettare ad hoc.
+
+16. **Post social con hashtag brevi**: i blocchi di hashtag nei post NON
+   devono essere lunghi: massimo ~10 hashtag totali (#formbit24 + tema +
+   virali ridotti, vedi regola 5). Richiesta esplicita dell'utente.
+
+17. **Grafica da FILM, mai cartoni animati (regole 12/14/15 riformulate,
+   richiesta esplicita ripetuta dall'utente)**: grafica e video dinamici,
+   belli e accattivanti, «come se fosse un film, non animazione». NIENTE
+   stile cartone/illustrazione piatta: foto reali (PD/CC0) + movimento
+   cinematografico + ricostruzioni fotorealistiche. Se una scena sembra un
+   cartone animato, va rifatta.
+
+18. **Copertine BELLE**: le copertine devono essere curate e d'impatto:
+   foto evocative di qualità (nitide, cinematografiche, mai foto brutte,
+   sfocate o banali), composizione curata, titolo grande leggibile. Se la
+   foto di partenza è brutta, cercarne una migliore su Wikimedia Commons
+   (PD/CC0) o ricostruire la scena in modo fotorealistico.
+
+19. **Logo e outro con CTA in OGNI video (richiesta esplicita utente)**:
+   - **Logo Formbit24 in basso a destra, piccolo**, presente in OGNI scena
+     del video (watermark costante);
+   - **Outro finale con logo CENTRATO** e **CTA**: «Se il video ti è
+     piaciuto condividilo, seguici e metti mi piace!» (tutti e tre gli
+     inviti: condividere, seguire, mettere mi piace). L'outro è un
+     pacchetto grafico curato, non una scheda nera.
+
+20. **Logo natalizio SOLO fino al 6 gennaio**: il logo con cappello di
+   Natale (`branding/logo_natale.png`) si usa SOLO fino al **6 gennaio
+   (Epifania) incluso**; dal **7 gennaio** si torna al **logo normale**
+   (`branding/formbit24_logo.png`, senza cappello) in watermark, outro e
+   copertine. Richiesta esplicita dell'utente.
+
+21. **Nuovi argomenti retrotech: SEMPRE un elenco, mai scelta autonoma**
+   (richiesta esplicita utente): quando l'utente chiede un nuovo video, NON
+   scegliere l'argomento in autonomia. Proporre un **elenco di idee** da cui
+   l'utente sceglie, memorizzato in `tools/social_agent/IDEAS_RETROTECH.json`
+   (aggiornarlo: rimuovere le idee scelte/produce, aggiungerne di nuove). Gli
+   argomenti già trattati NON vanno riproposti.

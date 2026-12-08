@@ -1,0 +1,17 @@
+{
+  "nota": "Elenco idee video retrotech memorizzato su richiesta dell'utente (regola 21 di IMPOSTAZIONI_VIDEO.md): per ogni nuovo video proporre questo elenco e lasciare SCELTA all'utente, mai scegliere in autonomia. Escludere gli argomenti gia' trattati (RAM, screensaver, bip BIOS, bug Pentium, Windows 95, GW-BASIC, DoubleSpace, LightScribe/Zip/MiniDisc/FireWire/IrDA) e il floppy disk (rifiutato).",
+  "ideas": [
+    {"titolo": "Il modem 56k: il suono piu' famoso di Internet", "tema": "retro_storia"},
+    {"titolo": "Masterizzare un CD: quando bruciare dischi era un rito", "tema": "retro_storia"},
+    {"titolo": "La stampante ad aghi e il modulo continuo da strappare", "tema": "retro_storia"},
+    {"titolo": "Winamp e la rivoluzione MP3: skin, visual e 'it really whips'", "tema": "retro_storia"},
+    {"titolo": "Le BBS: Internet prima di Internet", "tema": "retro_storia"},
+    {"titolo": "MSN Messenger: la chat che riempiva le ore dopo scuola", "tema": "retro_storia"},
+    {"titolo": "Sound Blaster: quando il PC imparo' a fare sul serio con l'audio", "tema": "retro_storia"},
+    {"titolo": "Il Palm Pilot: lo smartphone del 1996", "tema": "retro_storia"},
+    {"titolo": "Le enciclopedie su CD-ROM: Encarta e la conoscenza in scatola", "tema": "retro_storia"},
+    {"titolo": "Prima della chiavetta USB: come si spostavano i file nel 1995", "tema": "retro_storia"},
+    {"titolo": "Il mouse a pallina: perche' andava pulito ogni settimana", "tema": "retro_storia"},
+    {"titolo": "Il joystick e il game port: i giochi anni '90", "tema": "retro_storia"}
+  ]
+}
