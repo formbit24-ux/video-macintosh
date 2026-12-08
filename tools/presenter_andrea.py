@@ -1,5 +1,7 @@
 # -*- coding: utf-8 -*-
-"""Presentatore standard FORMbit24: ANDREA (regola 22).
+"""DEPRECATO (regola 22): NON usare. Nessun avatar/persona IA nei nuovi video.
+
+Presentatore standard FORMbit24: ANDREA (regola 22, versione abrogata).
 
 Volto, luce, capelli, occhiali, giacca, gesti e labiale sono IDENTICI in
 ogni video: questo modulo e' l'UNICA fonte del personaggio. Non modificare

@@ -185,21 +185,18 @@ Regole applicate a tutti i video e valide per i prossimi:
    (aggiornarlo: rimuovere le idee scelte/produce, aggiungerne di nuove). Gli
    argomenti già trattati NON vanno riproposti.
 
-22. **Presentatore standard «Andrea»: SEMPRE lo stesso, in ogni video**
-   (richiesta esplicita utente: «da ora in poi sempre uguale»):
-   - il presentatore dei video è **Andrea** e il suo volto/render NON deve
-     MAI cambiare: l'unica fonte del personaggio è il modulo
-     **`tools/presenter_andrea.py`** (importarlo nei renderer, MAI copiare
-     il codice del volto nei singoli progetti);
-   - IDENTITÀ FISSA: pelle (222,178,142), capelli scuri (46,36,32),
-     occhiali sottili scuri, barba leggera, giacca blu navy con logo F24
-     ambra sul petto, luce direzionale chiara a sinistra / ombra a destra;
-   - labiale sincronizzato dall'inviluppo RMS del file `tts/<line>.wav`
-     a 30 fps; battiti di ciglia con semi fissi; bob/dondolio leggeri;
-   - chip nome «ANDREA · FORMBIT24» in alto a sinistra in ogni sua scena;
-   - voce di Andrea: **voce maschile** (miro) con impostazioni Empatica
-     (regola 13);
-   - posizioni possibili nel frame: destra (cxs 0.62), sinistra (cxs 0.38)
-     o centro (cxs 0.5), con la grafica sul lato opposto (regola 2);
-   - ogni modifica al volto va fatta SOLO nel modulo standard e va
-     comunicata all'utente prima di usarla.
+22. **NIENTE avatar né persone generate con l'IA — vale il VECCHIO SISTEMA**
+   (richiesta esplicita utente: «annulla e memorizza il vecchio sistema, non
+   fare più avatar né persona IA»; annulla la precedente idea del
+   presentatore standard «Andrea»):
+   - NEI NUOVI video NON usare MAI: presentatori avatar, volti umani
+     renderizzati, persone generate con l'IA, fotorealismi di persone;
+   - vale il **vecchio sistema** che ha sempre funzionato: **grafica
+     cinematografica (scene animate PIL: macchine, finestre, oggetti che
+     agiscono) + sola voce narrante** (regole 12-15), senza alcun
+     personaggio umano on-screen;
+   - il modulo `tools/presenter_andrea.py` è **DEPRECATO**: NON importarlo
+     e NON usarlo per nuovi video (resta in repo solo come storia);
+   - l'unico elemento umano ammesso: foto reali PD/CC0 (regola 17/18)
+     senza animazione di volti né lip-sync finto;
+   - questa regola vale per video 16:9, 9:16 e copertine.
