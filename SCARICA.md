@@ -37,6 +37,7 @@ per scaricarlo con un clic.
 | Winamp ed eMule: la giungla dei download | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_winamp_emule.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_winamp_emule_web.mp4) |
 | I bip del BIOS: quando il PC parlava | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_bios_bip.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_bios_bip_web.mp4) |
 | Screensaver: lo schermo che si bruciava da solo | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_screensaver.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_screensaver_web.mp4) |
+| Storia della memoria RAM | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_storia_ram.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_storia_ram_web.mp4) |
 
 ## Video 9:16 (TikTok, Reels, Shorts)
 
@@ -69,6 +70,7 @@ per scaricarlo con un clic.
 | Winamp ed eMule: la giungla dei download | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_winamp_emule_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_winamp_emule_social_light.mp4) |
 | I bip del BIOS: quando il PC parlava | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_bios_bip_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_bios_bip_social_light.mp4) |
 | Screensaver: lo schermo che si bruciava da solo | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_screensaver_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_screensaver_social_light.mp4) |
+| Storia della memoria RAM | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_storia_ram_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_storia_ram_social_light.mp4) |
 
 ## Copertine
 
@@ -101,6 +103,7 @@ per scaricarlo con un clic.
 | Winamp ed eMule: la giungla dei download | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/winamp_emule_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/winamp_emule_copertina_916.png) |
 | I bip del BIOS: quando il PC parlava | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/bios_bip_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/bios_bip_copertina_916.png) |
 | Screensaver: lo schermo che si bruciava da solo | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/screensaver_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/screensaver_copertina_916.png) |
+| Storia della memoria RAM | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/ram_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/ram_copertina_916.png) |
 
 ## Post social pronti da pubblicare
 
@@ -115,6 +118,7 @@ per scaricarlo con un clic.
 - [Winamp ed eMule: la giungla dei download](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_WINAMP_EMULE.md)
 - [I bip del BIOS: quando il PC parlava](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_BIOS.md)
 - [Screensaver: lo schermo che si bruciava da solo](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_SCREENSAVER.md)
+- [Storia della memoria RAM](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_RAM.md)
 - [Alfabetizzazione informatica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_ALFABETIZZAZIONE.md)
 - [Dos Shell](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_DOSSHELL.md)
 - [Sono tutti computer](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_TUTTI_COMPUTER.md)
