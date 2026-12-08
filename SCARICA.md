@@ -40,7 +40,7 @@ per scaricarlo con un clic.
 | Storia della memoria RAM | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_storia_ram.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_storia_ram_web.mp4) |
 | Le enciclopedie su CD-ROM | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_enciclopedie_cdrom.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_enciclopedie_cdrom_web.mp4) |
 | Storia di Mozilla Firefox e Thunderbird | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_firefox_thunderbird.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_firefox_thunderbird_web.mp4) |
-| Cosa serve la Cache nella CPU (con Andrea) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_cache_cpu.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_cache_cpu_web.mp4) |
+| Cosa serve la Cache nella CPU | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_cache_cpu.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_cache_cpu_web.mp4) |
 
 ## Video 9:16 (TikTok, Reels, Shorts)
 
@@ -76,7 +76,7 @@ per scaricarlo con un clic.
 | Storia della memoria RAM | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_storia_ram_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_storia_ram_social_light.mp4) |
 | Le enciclopedie su CD-ROM | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_enciclopedie_cdrom_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_enciclopedie_cdrom_social_light.mp4) |
 | Storia di Mozilla Firefox e Thunderbird | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_firefox_thunderbird_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_firefox_thunderbird_social_light.mp4) |
-| Cosa serve la Cache nella CPU (con Andrea) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_cache_cpu_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_cache_cpu_social_light.mp4) |
+| Cosa serve la Cache nella CPU | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_cache_cpu_social.mp4) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/video/formbit24_cache_cpu_social_light.mp4) |
 
 ## Copertine
 
@@ -112,7 +112,7 @@ per scaricarlo con un clic.
 | Storia della memoria RAM | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/ram_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/ram_copertina_916.png) |
 | Le enciclopedie su CD-ROM | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/enciclopedie_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/enciclopedie_copertina_916.png) |
 | Storia di Mozilla Firefox e Thunderbird | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/firefox_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/firefox_copertina_916.png) |
-| Cosa serve la Cache nella CPU (con Andrea) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/cache_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/cache_copertina_916.png) |
+| Cosa serve la Cache nella CPU | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/cache_copertina_169.png) | [Scarica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/covers/cache_copertina_916.png) |
 
 ## Post social pronti da pubblicare
 
@@ -130,7 +130,7 @@ per scaricarlo con un clic.
 - [Storia della memoria RAM](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_RAM.md)
 - [Le enciclopedie su CD-ROM](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_CDROM.md)
 - [Storia di Mozilla Firefox e Thunderbird](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_FIREFOX.md)
-- [Cosa serve la Cache nella CPU (con Andrea)](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_CACHE_CPU.md)
+- [Cosa serve la Cache nella CPU](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_CACHE_CPU.md)
 - [Alfabetizzazione informatica](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_ALFABETIZZAZIONE.md)
 - [Dos Shell](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_DOSSHELL.md)
 - [Sono tutti computer](https://github.com/formbit24-ux/video-macintosh/blob/vibe/macintosh-video-5bda83/SOCIAL_POSTS_TUTTI_COMPUTER.md)
