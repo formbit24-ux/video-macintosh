@@ -184,3 +184,22 @@ Regole applicate a tutti i video e valide per i prossimi:
    l'utente sceglie, memorizzato in `tools/social_agent/IDEAS_RETROTECH.json`
    (aggiornarlo: rimuovere le idee scelte/produce, aggiungerne di nuove). Gli
    argomenti già trattati NON vanno riproposti.
+
+22. **Presentatore standard «Andrea»: SEMPRE lo stesso, in ogni video**
+   (richiesta esplicita utente: «da ora in poi sempre uguale»):
+   - il presentatore dei video è **Andrea** e il suo volto/render NON deve
+     MAI cambiare: l'unica fonte del personaggio è il modulo
+     **`tools/presenter_andrea.py`** (importarlo nei renderer, MAI copiare
+     il codice del volto nei singoli progetti);
+   - IDENTITÀ FISSA: pelle (222,178,142), capelli scuri (46,36,32),
+     occhiali sottili scuri, barba leggera, giacca blu navy con logo F24
+     ambra sul petto, luce direzionale chiara a sinistra / ombra a destra;
+   - labiale sincronizzato dall'inviluppo RMS del file `tts/<line>.wav`
+     a 30 fps; battiti di ciglia con semi fissi; bob/dondolio leggeri;
+   - chip nome «ANDREA · FORMBIT24» in alto a sinistra in ogni sua scena;
+   - voce di Andrea: **voce maschile** (miro) con impostazioni Empatica
+     (regola 13);
+   - posizioni possibili nel frame: destra (cxs 0.62), sinistra (cxs 0.38)
+     o centro (cxs 0.5), con la grafica sul lato opposto (regola 2);
+   - ogni modifica al volto va fatta SOLO nel modulo standard e va
+     comunicata all'utente prima di usarla.
